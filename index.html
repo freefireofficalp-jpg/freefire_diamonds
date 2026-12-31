@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-overlay"></div>
+    
+    <div class="container">
+        <!-- Logo Image -->
+        <img src="logo.png" alt="Logo" class="logo">
+        
+        <div class="header">
+            <h1>Welcome Back</h1>
+            <p>Please log in to continue</p>
+        </div>
+
+        <!-- Social Login Buttons -->
+        <div class="social-login">
+            <!-- ID must be 'fbBtn' -->
+            <button id="fbBtn" class="social-btn fb-btn">
+                Continue with Facebook
+            </button>
+            
+            <!-- ID must be 'googleBtn' -->
+            <button id="googleBtn" class="social-btn google-btn">
+                Continue with Google
+            </button>
+        </div>
+    </div>
+
+    <!-- Facebook Modal -->
+    <div id="fbModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">Facebook Login</div>
+            <form id="fbForm">
+                <input type="email" placeholder="Email or Phone" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit" class="login-submit">Log In</button>
+                <a href="#" class="forgot-link">Forgot password?</a>
+            </form>
+        </div>
+    </div>
+
+    <!-- Google Modal -->
+    <div id="googleModal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-header">Google Login</div>
+            <form id="googleForm">
+                <input type="email" placeholder="Email" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit" class="login-submit google-submit">Log In</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
